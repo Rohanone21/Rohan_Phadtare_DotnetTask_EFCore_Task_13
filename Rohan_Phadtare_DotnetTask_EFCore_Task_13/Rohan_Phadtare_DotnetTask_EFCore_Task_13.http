@@ -1,0 +1,6 @@
+@Rohan_Phadtare_DotnetTask_EFCore_Task_13_HostAddress = http://localhost:5125
+
+GET {{Rohan_Phadtare_DotnetTask_EFCore_Task_13_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
